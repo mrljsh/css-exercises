@@ -1,0 +1,201 @@
+/* ===== Global ===== */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* ===== Header ===== */
+.app-header {
+  background: linear-gradient(135deg, #1a237e 0%, #1976d2 100%);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.app-title {
+  font-weight: 700 !important;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.app-subtitle {
+  opacity: 0.85;
+  margin-top: 8px !important;
+  font-style: italic;
+}
+
+/* ===== Content ===== */
+.app-content {
+  padding-top: 40px !important;
+  padding-bottom: 60px !important;
+}
+
+/* ===== Sections ===== */
+.section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-weight: 600 !important;
+  color: #1a237e;
+  margin-bottom: 20px !important;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #1976d2;
+  border-radius: 2px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ===== Add Button ===== */
+.add-button {
+  background: linear-gradient(135deg, #1976d2, #1a237e) !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 3px 12px rgba(25, 118, 210, 0.4) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.add-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(25, 118, 210, 0.5) !important;
+}
+
+/* ===== Top Movie Cards ===== */
+.top-cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.movie-card {
+  width: 280px;
+  border-radius: 16px !important;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Medal styling for top 3 */
+.gold-card {
+  border: 3px solid #ffd700 !important;
+}
+
+.gold-card .rank-badge {
+  background: linear-gradient(135deg, #ffd700, #ffaa00);
+}
+
+.silver-card {
+  border: 3px solid #c0c0c0 !important;
+}
+
+.silver-card .rank-badge {
+  background: linear-gradient(135deg, #c0c0c0, #a0a0a0);
+}
+
+.bronze-card {
+  border: 3px solid #cd7f32 !important;
+}
+
+.bronze-card .rank-badge {
+  background: linear-gradient(135deg, #cd7f32, #a0622e);
+}
+
+.rank-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.movie-card-image {
+  height: 350px;
+  object-fit: cover;
+}
+
+.movie-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px !important;
+}
+
+.movie-card-title {
+  font-weight: 700 !important;
+  color: #1a237e;
+  line-height: 1.3 !important;
+  min-height: 40px;
+}
+
+.movie-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.movie-card-details {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .top-cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .movie-card {
+    width: 90%;
+    max-width: 320px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-title {
+    font-size: 1.8rem !important;
+  }
+}
